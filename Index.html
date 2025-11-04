@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leyes de Gestalt</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-light text-dark">
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-success fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="#">Leyes Gestalt</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link text-white" href="#proximidad">Proximidad</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#semejanza">Semejanza</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#continuidad">Continuidad</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#cierre">Cierre</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#figurafondo">FiguraFondo</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#simetria">Simetría</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#region">Región común</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#destino">Destino común</a></li>
+        </ul>
+        <button id="modoBtn" class="btn btn-outline-light btn-sm">🌙 Oscuro</button>
+      </div>
+    </div>
+  </nav>
+  <header class="text-center text-white bg-success p-5 mt-5">
+    <h1>Leyes de la Gestalt 2DAW</h1>
+    <p>Una práctica de Boostrap sobre Leyes de Gestalt</p>
+  </header>
+  <main class="container my-5">
+
+    <section id="proximidad" class="mb-5">
+      <h2>1. Proximidad</h2>
+      <p>Los objetos que están cerca unos de otros se perciben como parte del mismo grupo. En diseño web, esta ley se usa para organizar menús, tarjetas o botones relacionados.  
+      Cuando los elementos guardan cierta distancia entre grupos, el ojo los interpreta como categorías distintas.  
+      Una buena separación mejora la legibilidad y la jerarquía visual.  
+      </p>
+      <img src="../imagenes/proximidad.png" class="img-fluid rounded" alt="Ejemplo proximidad">
+    </section>
+
+    <section id="semejanza" class="mb-5">
+      <h2>2. Semejanza</h2>
+      <p>Elementos que comparten color, forma o tamaño se perciben como relacionados.  
+      Esta ley se aplica al usar estilos coherentes para botones, iconos o enlaces.  
+      La consistencia visual ayuda a los usuarios a reconocer patrones y comportamientos.  
+      Evita usar demasiadas variaciones de estilo, ya que generan confusión visual.  
+      </p>
+      <img src="../imagenes/semejanza.png" class="img-fluid rounded" alt="Ejemplo semejanza">
+    </section>
+
+    <section id="continuidad" class="parallax mb-5 text-white text-center p-5">
+      <h2>3. Continuidad</h2>
+      <p>La mente humana tiende a seguir líneas o curvas suaves.  
+      En interfaces, los elementos alineados o con flujo direccional guían la mirada del usuario.  
+      La continuidad crea rutas naturales de lectura o desplazamiento.  
+      Se usa en carruseles, formularios o líneas de tiempo para conectar pasos visualmente.  
+      </p>
+    </section>
+
+    <section id="cierre" class="mb-5">
+      <h2>4. Cierre</h2>
+      <p>El cerebro completa automáticamente figuras incompletas para formar un todo.  
+      Los logos o íconos minimalistas aprovechan este principio.  
+      Mostrar solo parte de la figura puede reducir la complejidad sin perder comprensión.  
+      Esta ley refuerza la capacidad de simplificar el diseño sin perder claridad.  
+      </p>
+      <img src="../imagenes/cierre.jpg" class="img-fluid rounded" alt="Ejemplo cierre">
+    </section>
+
+    <section id="figurafondo" class="parallax mb-5 text-white text-center p-5">
+      <h2>5. FiguraFondo</h2>
+      <p>Distinguimos una figura principal del fondo que la rodea.  
+      Un buen contraste ayuda a identificar los elementos más importantes.  
+      La jerarquía entre figura y fondo guía la atención del usuario.  
+      Evita fondos con demasiado detalle que distraigan de la información principal.  
+      </p>
+    </section>
+
+    <section id="simetria" class="mb-5">
+      <h2>6. Simetría y Orden</h2>
+      <p>Las composiciones equilibradas generan sensación de estabilidad.  
+      La simetría se asocia a armonía y estructura limpia.  
+      En interfaces, ayuda a que el usuario perciba orden y claridad.  
+      Un diseño desbalanceado puede transmitir confusión o caos visual.  
+      </p>
+      <img src="../imagenes/simetria.jpg" class="img-fluid rounded" alt="Ejemplo simetría">
+    </section>
+
+    <section id="region" class="mb-5">
+      <h2>7. Región común</h2>
+      <p>Los objetos que se encuentran dentro de un mismo contenedor visual se perciben como un grupo.  
+      Es útil en tarjetas, bloques o secciones que agrupan contenido relacionado.  
+      Este principio se usa en paneles de ajustes o formularios divididos en áreas.  
+      Refuerza la idea de relación visual y funcional entre los elementos.  
+      </p>
+      <img src="../imagenes/regioncomun.png" class="img-fluid rounded" alt="Ejemplo región común">
+    </section>
+
+    <section id="destino" class="mb-5">
+      <h2>8. Destino común</h2>
+      <p>Los elementos que se mueven o apuntan en la misma dirección se perciben como relacionados.  
+      En animaciones, menús o iconos en fila, la dirección compartida crea unidad.  
+      Este principio guía la atención hacia un punto o acción concreta.  
+      Se utiliza también para mostrar progreso o desplazamiento visual.  
+      </p>
+      <img src="../imagenes/destinocomun.png" class="img-fluid rounded" alt="Ejemplo destino común">
+    </section>
+  </main>
+  <footer class="bg-success text-white text-center p-3">
+    <p>Práctica Bootstrap — Pol García Gallego</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

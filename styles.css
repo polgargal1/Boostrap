@@ -1,0 +1,48 @@
+body {
+  scroll-behavior: smooth;
+
+}
+
+.container {
+  max-width: 900px;
+}
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+#continuidad {
+  background-image: url('https://images.unsplash.com/photo-1506765515384-028b60a970df?w=1600');
+}
+#figurafondo {
+  background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?w=1600');
+}
+
+body.dark {
+  background-color: #222;
+  color: #eee;
+}
+body.dark .navbar {
+  background-color: #1b4332 !important;
+}
+body.dark footer {
+  background-color: #1b4332 !important;
+}
+
+.navbar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+}
+.navbar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  color: #004d00 !important;
+  font-weight: bold;
+}
+
+/* parallax texto */
+.parallax h2, .parallax p {
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
